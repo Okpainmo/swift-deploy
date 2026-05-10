@@ -9,6 +9,8 @@ from fastapi import FastAPI, HTTPException, Request, Response
 from pydantic import BaseModel, Field
 
 
+import utils.transport
+import utils.session
 STARTED_AT = time.monotonic()
 MODE = os.environ.get("MODE", "stable") or "stable"
 APP_VERSION = os.environ.get("APP_VERSION", "1.0.0") or "1.0.0"
